@@ -1,0 +1,11 @@
+{
+    "display_name": "Chat List",
+    "loading_order": 9,
+    "requires": [],
+    "optional": [],
+    "js": "index.js",
+    "css": "style.css",
+    "author": "anonornot",
+    "version": "1.0.0",
+    "homePage": ""
+}
